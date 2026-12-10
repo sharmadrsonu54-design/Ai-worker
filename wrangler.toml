@@ -1,6 +1,4 @@
-toml
-
-name "soft-dream-413eastro-api"
+ame "soft-dream-413eastro-api"
 
 main "index.js"
 
