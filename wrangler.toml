@@ -4,6 +4,4 @@ name "soft-dream-413eastro-api"
 
 main "index.js"
 
-compatibility_date = "2024-12-01"
-
-Use code with caution.
+compatibility_date = "2024-12-01''
